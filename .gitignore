@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+RELATORIO.md
+agy-log.txt
+CODEX-FIM.txt
+.DS_Store
+*.log
+coverage/
